@@ -1,0 +1,12 @@
+{
+  "name": "qr-limit",
+  "version": "1.0.0",
+  "main": "qrcode.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node qrcode.js"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4"
+  }
+}

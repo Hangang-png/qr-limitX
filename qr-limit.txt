@@ -1,0 +1,23 @@
+QR-LIMIT 使用步骤
+=================
+
+1. 解压缩 qr-limit.zip
+   unzip qr-limit.zip
+   cd qr-limit
+
+2. 安装依赖
+   npm install
+
+3. 生成二维码
+   node qrcode.js
+
+   运行后会在项目目录下生成 qrcode.png
+
+4. 启动本地服务 (例如使用 Vercel/Netlify 部署)
+   部署后访问以下格式的链接：
+   https://yourdomain.com/api/redirect?limit=50&url=https://example.com
+
+   - limit=50 表示最多允许访问 50 次
+   - url=https://example.com 表示目标跳转地址
+
+5. 当访问次数超过限制时，会自动跳转到 expired.html 页面。
